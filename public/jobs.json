@@ -1,0 +1,218 @@
+[
+    {
+      "id": "1",
+      "name": "TechNova",
+      "logo": "https://i.ibb.co.com/C5pdYf0D/tecno.jpg",
+      "location": "Dhaka, Bangladesh",
+      "website": "https://technova.com",
+      "industry": "Software Development",
+      "jobs": [
+        {
+          "id": "job-001",
+          "title": "Frontend Developer",
+          "bannerImage": "https://i.ibb.co.com/xd8fYrt/tecnova-banner.jpg",
+          "location": "Remote",
+          "salary": "$1000 - $1500",
+          "jobType": "Full-time",
+          "description": "We are looking for a passionate Frontend Developer to join our team.",
+          "requirements": [
+            "Proficient in HTML, CSS, and JavaScript",
+            "Experience with React or Vue.js",
+            "Familiarity with RESTful APIs",
+            "Good understanding of responsive design",
+            "Excellent problem-solving skills"
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "2",
+      "name": "DataBridge",
+      "logo": "https://i.ibb.co.com/xtCp1h5J/2.jpg",
+      "location": "Chattogram, Bangladesh",
+      "website": "https://databridge.io",
+      "industry": "Data Analytics",
+      "jobs": [
+        {
+          "id": "job-002",
+          "title": "Data Analyst",
+          "bannerImage": "https://i.ibb.co.com/r2Dwrcd3/b2.jpg",
+          "location": "On-site",
+          "salary": "$1200 - $1800",
+          "jobType": "Full-time",
+          "description": "Analyze large datasets to identify trends and insights.",
+          "requirements": [
+            "Strong SQL knowledge",
+            "Experience with Python or R",
+            "Knowledge of data visualization tools",
+            "Analytical mindset",
+            "Attention to detail"
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "3",
+      "name": "CloudStack",
+      "logo": "https://i.ibb.co.com/pjkWN7P2/3.png",
+      "location": "Sylhet, Bangladesh",
+      "website": "https://cloudstack.com",
+      "industry": "Cloud Computing",
+      "jobs": [
+        {
+          "id": "job-003",
+          "title": "DevOps Engineer",
+          "bannerImage": "https://i.ibb.co.com/jvStH5VL/b3.jpg",
+          "location": "Hybrid",
+          "salary": "$1500 - $2000",
+          "jobType": "Full-time",
+          "description": "Maintain CI/CD pipelines and cloud infrastructure.",
+          "requirements": [
+            "Experience with AWS or Azure",
+            "Knowledge of Docker and Kubernetes",
+            "Strong scripting skills",
+            "Familiarity with Jenkins or GitHub Actions",
+            "Problem-solving ability"
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "4",
+      "name": "PixelForge",
+      "logo": "https://i.ibb.co.com/yB04M9zF/4.jpg",
+      "location": "Rajshahi, Bangladesh",
+      "website": "https://pixelforge.design",
+      "industry": "UI/UX Design",
+      "jobs": [
+        {
+          "id": "job-004",
+          "title": "UI/UX Designer",
+          "bannerImage": "https://i.ibb.co.com/jvPGHdC3/b4.jpg",
+          "location": "Remote",
+          "salary": "$800 - $1300",
+          "jobType": "Part-time",
+          "description": "Design intuitive and engaging user experiences.",
+          "requirements": [
+            "Proficiency in Figma or Adobe XD",
+            "Strong portfolio",
+            "Understanding of design systems",
+            "Creativity and user-centric thinking",
+            "Attention to detail"
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "5",
+      "name": "CyberNetics",
+      "logo": "https://i.ibb.co.com/0jm67sTw/5.jpg",
+      "location": "Barisal, Bangladesh",
+      "website": "https://cybernetics.co",
+      "industry": "Cybersecurity",
+      "jobs": [
+        {
+          "id": "job-005",
+          "title": "Security Analyst",
+          "bannerImage": "https://i.ibb.co.com/yw5N215/bb5.jpg",
+          "location": "On-site",
+          "salary": "$1400 - $1900",
+          "jobType": "Full-time",
+          "description": "Monitor and analyze security threats and vulnerabilities.",
+          "requirements": [
+            "Knowledge of network security",
+            "Experience with SIEM tools",
+            "Understanding of OWASP top 10",
+            "Incident response skills",
+            "Certifications like CEH or CompTIA Security+"
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "6",
+      "name": "InnoSoft",
+      "logo": "https://i.ibb.co.com/kg2QSJTH/6.png",
+      "location": "Khulna, Bangladesh",
+      "website": "https://innosoft.dev",
+      "industry": "IT Services",
+      "jobs": [
+        {
+          "id": "job-006",
+          "title": "Backend Developer",
+          "bannerImage": "https://i.ibb.co.com/FLcKDjvT/b6.jpg",
+          "location": "Hybrid",
+          "salary": "$1100 - $1600",
+          "jobType": "Full-time",
+          "description": "Build scalable backend systems using modern technologies.",
+          "requirements": [
+            "Proficient in Node.js or Django",
+            "Experience with databases (SQL/NoSQL)",
+            "API development knowledge",
+            "Version control with Git",
+            "Strong debugging skills"
+          ]
+        }
+      ]
+    },
+
+    {
+      "id": "7",
+      "name": "AquaSoft",
+      "logo": "https://i.ibb.co.com/cXFnNv8C/7.png",
+      "location": "Comilla, Bangladesh",
+      "website": "https://aquasoft.io",
+      "industry": "Software Solutions",
+      "jobs": [
+        {
+          "id": "job-007",
+          "title": "QA Engineer",
+          "bannerImage": "https://i.ibb.co.com/hFKPrXHm/b7.jpg",
+          "location": "Remote",
+          "salary": "$900 - $1300",
+          "jobType": "Contract",
+          "description": "Test software applications to ensure quality and functionality.",
+          "requirements": [
+            "Knowledge of manual and automated testing",
+            "Experience with Selenium or Cypress",
+            "Bug tracking tools familiarity",
+            "Attention to detail",
+            "Analytical skills"
+          ]
+        }
+      ]
+    },
+    
+    {
+      "id": "8",
+      "name": "GreenByte",
+      "logo": "https://i.ibb.co.com/cK92c7t8/8.jpg",
+      "location": "Rangpur, Bangladesh",
+      "website": "https://greenbyte.tech",
+      "industry": "Green Tech",
+      "jobs": [
+        {
+          "id": "job-008",
+          "title": "IoT Developer",
+          "bannerImage": "https://i.ibb.co.com/mr328g2S/b8.jpg",
+          "location": "On-site",
+          "salary": "$1300 - $1700",
+          "jobType": "Full-time",
+          "description": "Develop smart IoT devices and connectivity solutions.",
+          "requirements": [
+            "Experience with Arduino or Raspberry Pi",
+            "Embedded C/C++ skills",
+            "Sensor integration knowledge",
+            "IoT cloud platforms",
+            "Problem-solving mindset"
+          ]
+        }
+      ]
+    }
+  ]
+  
