@@ -1,12 +1,56 @@
-# React + Vite
+# JobTrack 🚀
+![ Screenshot](https://i.postimg.cc/bY4Fw6SP/jov.png)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Live Site:** [JobTrack Live](https://effulgent-snickerdoodle-65f789.netlify.app/)
 
-Currently, two official plugins are available:
+JobTrack is an innovative and user-friendly platform designed to help job seekers explore a wide variety of job opportunities across multiple companies. It acts as a centralized hub where users can find job listings, review the criteria, and determine whether they qualify — all before applying.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 📌 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Modern & Responsive Design** — Works seamlessly on mobile, tablet, and desktop.
+- **User Authentication** — Secure login, registration, Google login, and logout functionality.
+- **Protected Routes** — Company details and My Profile pages are private.
+- **Company Listings** — Browse multiple companies with their logos and details.
+- **Job Details Modal** — View full job details and apply directly via an external link.
+- **My Profile Page** — Displays user name, email, photo, and allows profile updates.
+- **Forgot Password** — Functional password reset feature.
+- **Dynamic Page Titles** — Each route updates the browser tab title.
+- **Unique Design** — Clean UI with engaging layout and animations.
+- **404 Page** — Custom not found page.
+- **Animations** — Implemented with Framer Motion for smooth transitions.
+
+---
+
+## 🏗️ Layout Structure
+
+- **Header/Navbar** with logo, navigation links, authentication controls.
+- **Footer** with basic info and links.
+- **Main Content Area** that changes per route.
+- **Responsive Grid & Flex Layouts** for company and job listings.
+
+---
+
+## 🛠️ Technologies Used
+
+- **Frontend:** React, React Router DOM, Tailwind CSS
+- **Authentication:** Firebase Authentication (Email/Password + Google Sign-In)
+- **State Management & Data:** React Hooks, Context API
+- **Animations:** Framer Motion
+- **Hosting:** Netlify / Firebase Hosting
+
+---
+
+## 📦 NPM Packages
+
+- `react`
+- `react-router-dom`
+- `firebase`
+- `react-hot-toast`
+- `framer-motion`
+- `prop-types`
+
+---
+
+
