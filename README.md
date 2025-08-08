@@ -54,3 +54,10 @@ JobTrack is an innovative and user-friendly platform designed to help job seeker
 ---
 
 
+## 👨‍💻 Developer
+
+**Your Name**
+-   sumaiya Afroza
+- Email: sumaiya.afroza.99@gmail.com
+
+---
